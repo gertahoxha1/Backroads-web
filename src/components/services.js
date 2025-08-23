@@ -1,4 +1,4 @@
-import Title from "./Title";
+import Title from "./titulli";
 import { services } from "../data";
 
 const Services = () => {
